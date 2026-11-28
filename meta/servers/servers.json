@@ -22,7 +22,7 @@
         "en-US": "Wheat Farm",
         "de-DE-playing": "[player] spielt aktuell Wheat Farm.",
         "en-US-playing": "[player] is currently playing Wheat Farm.",
-        "desc-de-DE": "WheatFarm ist ein Spielmodus bei jedem jeder Spieler Weizen farmen kann. Es gibt verschiedene Möglichkeiten, Weizen zu farmen, wie z.B. durch einfaches Farmen oder durch Generatoren. Es gibt auch verschiedene Upgrades, die die Effizienz des Farmens verbessern können.",
+        "desc-de-DE": "WheatFarm ist ein Spielmodus bei dem jeder Spieler Weizen farmen kann. Es gibt verschiedene Möglichkeiten, Weizen zu farmen, wie z.B. durch einfaches Farmen oder durch Generatoren. Es gibt auch verschiedene Upgrades, die die Effizienz des Farmens verbessern können.",
         "desc-en-US": "Wheat Farm is a game mode where every player can farm wheat. There are different ways to farm wheat, such as simple farming or through generators. There are also various upgrades that can improve the efficiency of farming.",
         "internal": "wheatfarm"
     },
