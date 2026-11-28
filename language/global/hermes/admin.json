@@ -104,36 +104,36 @@
         "en-US": "[grey]Rating: [blue]<value></color> · Deviation: <deviation></color>"
     },
     "Hermes.admin.gui.host.name": {
-        "de-DE": "[blue]<target></color> [grey]· <id></color>",
-        "en-US": "[blue]<target></color> [grey]· <id></color>"
+        "de-DE": "[blue]<target></color> [grey](<id>)</color>",
+        "en-US": "[blue]<target></color> [grey](<id>)</color>"
     },
     "Hermes.admin.gui.host.lore": {
-        "de-DE": "[grey]Status: <status></color><br>[grey]Runden: [blue]<rounds></color></color><br>[grey]Spieler: [blue]<players></color></color><br>[blue]Linksklick</color> [grey]für Runden</color><br>[blue]Rechtsklick</color> [grey]für die vollständige UUID</color>",
-        "en-US": "[grey]Status: <status></color><br>[grey]Rounds: [blue]<rounds></color></color><br>[grey]Players: [blue]<players></color></color><br>[blue]Left-click</color> [grey]to view rounds</color><br>[blue]Right-click</color> [grey]for the full UUID</color>"
+        "de-DE": "<br>[grey]Status: <status></color><br>[grey]Runden: [blue]<rounds></color></color><br>[grey]Spieler: [blue]<players></color></color>",
+        "en-US": "<br>[grey]Status: <status></color><br>[grey]Rounds: [blue]<rounds></color></color><br>[grey]Players: [blue]<players></color></color>"
     },
     "Hermes.admin.gui.host.copy": {
         "de-DE": "[grey]Klicke auf [blue]<id></color>, um die vollständige Planet-UUID zu kopieren.</color>",
         "en-US": "[grey]Click [blue]<id></color> to copy the full planet UUID.</color>"
     },
     "Hermes.admin.gui.host.rounds": {
-        "de-DE": "[blue]Runden · <id></color>",
-        "en-US": "[blue]Rounds · <id></color>"
+        "de-DE": "ʀᴜɴᴅᴇɴ (<id>)",
+        "en-US": "ʀᴏᴜɴᴅꜱ (<id>)"
     },
     "Hermes.admin.gui.name": {
         "de-DE": "[blue]<name></color>",
         "en-US": "[blue]<name></color>"
     },
     "Hermes.admin.gui.queue.lore": {
-        "de-DE": "[grey]Queue: [blue]<id></color></color><br>[grey]Spieler: [blue]<players></color></color><br>[grey]Anmeldungen: <entries></color><br>[grey]Typische Wartezeit: <wait></color><br>[grey]Längste aktuelle Wartezeit: <oldest></color>",
-        "en-US": "[grey]Queue: [blue]<id></color></color><br>[grey]Players: [blue]<players></color></color><br>[grey]Entries: <entries></color><br>[grey]Typical wait: <wait></color><br>[grey]Longest current wait: <oldest></color>"
+        "de-DE": "<br>[grey]Spieler: [blue]<players></color></color><br>[grey]Anmeldungen: [blue]<entries></color></color><br><br>[grey]Typische Wartezeit: [blue]<wait></color></color><br>[grey]Längste Wartezeit: [blue]<oldest></color></color><br><br>[dark_grey]<id></color><br>",
+        "en-US": "<br>[grey]Players: [blue]<players></color></color><br>[grey]Entries: [blue]<entries></color></color><br><br>[grey]Typical wait: [blue]<wait></color></color><br>[grey]Longest wait: [blue]<oldest></color></color><br><br>[dark_grey]<id></color><br>"
     },
     "Hermes.admin.gui.inspect.lore": {
-        "de-DE": "[grey]Welt: <world></color><br>[grey]Queue: <queue></color><br>[grey]Format: <layout></color>",
-        "en-US": "[grey]World: <world></color><br>[grey]Queue: <queue></color><br>[grey]Format: <layout></color>"
+        "de-DE": "<br>[grey]Format: [blue]<layout></color></color><br>[grey]Welt: [blue]<world></color></color><br>[grey]Queue: [blue]<queue></color></color>",
+        "en-US": "<br>[grey]Format: [blue]<layout></color></color><br>[grey]World: [blue]<world></color></color><br>[grey]Queue: [blue]<queue></color></color>"
     },
     "Hermes.admin.gui.team.lore": {
-        "de-DE": "[grey]Spieler: <players></color><br>[grey]Punkte: <score></color><br>[grey]Platz: <placement></color>",
-        "en-US": "[grey]Players: <players></color><br>[grey]Score: <score></color><br>[grey]Place: <placement></color>"
+        "de-DE": "<br>[grey]Spieler: [blue]<players></color></color><br>[grey]Punkte: [blue]<score></color></color><br>[grey]Platz: [blue]<placement></color></color><br>",
+        "en-US": "<br>[grey]Players: [blue]<players></color></color><br>[grey]Score: [blue]<score></color></color><br>[grey]Place: [blue]<placement></color></color><br>"
     },
     "Hermes.admin.gui.teams.empty": {
         "de-DE": "[grey]Keine Teams vorhanden.</color>",
@@ -144,11 +144,107 @@
         "en-US": "[blue]Refresh</color>"
     },
     "Hermes.admin.gui.round.lore": {
-        "de-DE": "[grey]Runde: [blue]<id></color></color><br>[grey]Host: <host></color><br>[grey]Status: <status></color><br>[grey]Spieler: <players></color>",
-        "en-US": "[grey]Round: [blue]<id></color></color><br>[grey]Host: <host></color><br>[grey]Status: <status></color><br>[grey]Players: <players></color>"
+        "de-DE": "<br>[grey]Status: <status></color><br>[grey]Host: [blue]<host></color></color><br>[grey]Spieler: [blue]<players></color></color>",
+        "en-US": "<br>[grey]Status: <status></color><br>[grey]Host: [blue]<host></color></color><br>[grey]Players: [blue]<players></color></color>"
     },
     "Hermes.admin.gui.round.open": {
-        "de-DE": "[blue]Linksklick</color> [grey]für Details</color>",
-        "en-US": "[blue]Left-click</color> [grey]for details</color>"
+        "de-DE": "<br>[blue][ARROW]</color> [grey][blue]Linksklick</color>, um Details zu öffnen</color><br>",
+        "en-US": "<br>[blue][ARROW]</color> [grey][blue]Left-click</color> to view details</color><br>"
+    },
+    "Hermes.admin.gui.hosts.title": {
+        "de-DE": "ʜᴇʀᴍᴇꜱ-ʜᴏꜱᴛꜱ",
+        "en-US": "ʜᴇʀᴍᴇꜱ ʜᴏꜱᴛꜱ"
+    },
+    "Hermes.admin.gui.rounds.title": {
+        "de-DE": "ᴀᴋᴛɪᴠᴇ ʀᴜɴᴅᴇɴ",
+        "en-US": "ᴀᴄᴛɪᴠᴇ ʀᴏᴜɴᴅꜱ"
+    },
+    "Hermes.admin.gui.queues.title": {
+        "de-DE": "ᴡᴀʀᴛᴇꜱᴄʜʟᴀɴɢᴇɴ",
+        "en-US": "Qᴜᴇᴜᴇꜱ"
+    },
+    "Hermes.admin.gui.inspect.title": {
+        "de-DE": "ʀᴜɴᴅᴇɴᴅᴇᴛᴀɪʟꜱ",
+        "en-US": "ʀᴏᴜɴᴅ ᴅᴇᴛᴀɪʟꜱ"
+    },
+    "Hermes.admin.gui.round.name": {
+        "de-DE": "[blue]<name></color> [grey](<id>)</color>",
+        "en-US": "[blue]<name></color> [grey](<id>)</color>"
+    },
+    "Hermes.admin.gui.host.capacity": {
+        "de-DE": "[grey]  <mode>: [blue]<active>/<limit></color></color>",
+        "en-US": "[grey]  <mode>: [blue]<active>/<limit></color></color>"
+    },
+    "Hermes.admin.gui.host.actions": {
+        "de-DE": "<br>[blue][ARROW]</color> [grey][blue]Linksklick</color>, um Runden zu öffnen</color><br>[blue][ARROW]</color> [grey][blue]Rechtsklick</color>, um die Planet-UUID zu kopieren</color><br>",
+        "en-US": "<br>[blue][ARROW]</color> [grey][blue]Left-click</color> to view rounds</color><br>[blue][ARROW]</color> [grey][blue]Right-click</color> to copy the planet UUID</color><br>"
+    },
+    "Hermes.admin.gui.round.copy": {
+        "de-DE": "[grey]Klicke auf [blue]<id></color>, um die vollständige Runden-ID zu kopieren.</color>",
+        "en-US": "[grey]Click [blue]<id></color> to copy the full round ID.</color>"
+    },
+    "Hermes.admin.gui.inspect.copyHint": {
+        "de-DE": "<br>[blue][ARROW]</color> [grey]Klicke, um die [blue]Runden-ID</color> zu kopieren</color><br>",
+        "en-US": "<br>[blue][ARROW]</color> [grey]Click to copy the [blue]round ID</color></color><br>"
+    },
+    "Hermes.admin.gui.refresh.lore": {
+        "de-DE": "<br>[blue][ARROW]</color> [grey]Klicke, um die Ansicht zu aktualisieren</color><br>",
+        "en-US": "<br>[blue][ARROW]</color> [grey]Click to refresh this view</color><br>"
+    },
+    "Hermes.admin.gui.host.status.ready": {
+        "de-DE": "[green]Bereit</color>",
+        "en-US": "[green]Ready</color>"
+    },
+    "Hermes.admin.gui.host.status.draining": {
+        "de-DE": "[yellow]Läuft aus</color>",
+        "en-US": "[yellow]Draining</color>"
+    },
+    "Hermes.admin.gui.host.status.offline": {
+        "de-DE": "[red]Offline</color>",
+        "en-US": "[red]Offline</color>"
+    },
+    "Hermes.admin.gui.round.status.created": {
+        "de-DE": "[yellow]Erstellt</color>",
+        "en-US": "[yellow]Created</color>"
+    },
+    "Hermes.admin.gui.round.status.allocating": {
+        "de-DE": "[yellow]Wird zugeteilt</color>",
+        "en-US": "[yellow]Allocating</color>"
+    },
+    "Hermes.admin.gui.round.status.preparing": {
+        "de-DE": "[yellow]Wird vorbereitet</color>",
+        "en-US": "[yellow]Preparing</color>"
+    },
+    "Hermes.admin.gui.round.status.waiting": {
+        "de-DE": "[yellow]Wartet auf Spieler</color>",
+        "en-US": "[yellow]Waiting for players</color>"
+    },
+    "Hermes.admin.gui.round.status.starting": {
+        "de-DE": "[yellow]Startet</color>",
+        "en-US": "[yellow]Starting</color>"
+    },
+    "Hermes.admin.gui.round.status.running": {
+        "de-DE": "[green]Läuft</color>",
+        "en-US": "[green]Running</color>"
+    },
+    "Hermes.admin.gui.round.status.ending": {
+        "de-DE": "[orange]Endet</color>",
+        "en-US": "[orange]Ending</color>"
+    },
+    "Hermes.admin.gui.round.status.cleanup": {
+        "de-DE": "[orange]Wird aufgeräumt</color>",
+        "en-US": "[orange]Cleaning up</color>"
+    },
+    "Hermes.admin.gui.round.status.finished": {
+        "de-DE": "[green]Abgeschlossen</color>",
+        "en-US": "[green]Finished</color>"
+    },
+    "Hermes.admin.gui.round.status.cancelled": {
+        "de-DE": "[red]Abgebrochen</color>",
+        "en-US": "[red]Cancelled</color>"
+    },
+    "Hermes.admin.gui.round.status.failed": {
+        "de-DE": "[red]Fehlgeschlagen</color>",
+        "en-US": "[red]Failed</color>"
     }
 }
