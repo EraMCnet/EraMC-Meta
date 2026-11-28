@@ -307,6 +307,30 @@
         "de-DE": "Wither Spawn Geräusche",
         "en-US": "Wither spawn sounds"
     },
+    "notify_friends": {
+        "de-DE": "Freunde benachrichtigen",
+        "en-US": "Notify friends"
+    },
+    "notify_friends.lore.true": {
+        "de-DE": "<br><!i>[grey][blue][ROUNDDOT]</color> Stelle ein, ob deine [blue]Freunde benachrichtigt</color> werden sollen, wenn du online kommst, einen anderen Spielmodus spielst, oder wenn du den Server verlässt.</color><br><br><!i>[grey][blue][ARROW]</color> Klicke um diese [blue]Einstellung</color> zu [red]deaktivieren</color>!</color>",
+        "en-US": "<br><!i>[grey][blue][ROUNDDOT]</color> Set whether your [blue]friends are notified</color> when you come online, switch to a different game mode, or leave the server.<br><br><!i>[grey][blue][ARROW]</color> Click to [red]disable</color> this [blue]setting</color>!</color>"
+    },
+    "notify_friends.lore.false": {
+        "de-DE": "<br><!i>[grey][blue][ROUNDDOT]</color> Stelle ein, ob deine [blue]Freunde benachrichtigt</color> werden sollen, wenn du online kommst, einen anderen Spielmodus spielst, oder wenn du den Server verlässt.</color><br><br><!i>[grey][blue][ARROW]</color> Klicke um diese [blue]Einstellung</color> zu [green]aktivieren</color>!</color>",
+        "en-US": "<br><!i>[grey][blue][ROUNDDOT]</color> Set whether your [blue]friends are notified</color> when you come online, switch to a different game mode, or leave the server.<br><br><!i>[grey][blue][ARROW]</color> Click to [green]enable</color> this [blue]setting</color>!</color>"
+    },
+    "show_gamemode_to_others.name": {
+        "de-DE": "Spielmodus für andere anzeigen",
+        "en-US": "Show gamemode to others"
+    },
+    "show_gamemode_to_others.lore.true": {
+        "de-DE": "<br><!i>[grey][blue][ROUNDDOT]</color> Stelle ein, ob andere Spieler sehen können, welchen [blue]Spielmodus</color> du gerade spielst.</color><br><br><!i>[grey][blue][ARROW]</color> Klicke um diese [blue]Einstellung</color> zu [red]deaktivieren</color>!</color>",
+        "en-US": "<br><!i>[grey][blue][ROUNDDOT]</color> Set whether other players can see which [blue]gamemode</color> you are currently playing.<br><br><!i>[grey][blue][ARROW]</color> Click to [red]disable</color> this [blue]setting</color>!</color>"
+    },
+    "show_gamemode_to_others.lore.false": {
+        "de-DE": "<br><!i>[grey][blue][ROUNDDOT]</color> Stelle ein, ob andere Spieler sehen können, welchen [blue]Spielmodus</color> du gerade spielst.</color><br><br><!i>[grey][blue][ARROW]</color> Klicke um diese [blue]Einstellung</color> zu [green]aktivieren</color>!</color>",
+        "en-US": "<br><!i>[grey][blue][ROUNDDOT]</color> Set whether other players can see which [blue]gamemode</color> you are currently playing.<br><br><!i>[grey][blue][ARROW]</color> Click to [green]enable</color> this [blue]setting</color>!</color>"
+    },
     "wither_spawn_sounds.lore.true": {
         "de-DE": "<br><!i>[grey][blue][ROUNDDOT]</color> Stelle ein, ob du [blue]Wither Spawn Geräusche</color> hören möchtest.</color><br><br><!i>[grey][blue][ARROW]</color> Klicke um diese [blue]Einstellung</color> zu [red]deaktivieren</color>!</color>",
         "en-US": "<br><!i>[grey][blue][ROUNDDOT]</color> Set whether you want to hear [blue]wither spawn sounds</color>.<br><br><!i>[grey][blue][ARROW]</color> Click to [red]disable</color> this [blue]setting</color>!</color>"
