@@ -307,7 +307,7 @@
         "de-DE": "Wither Spawn Geräusche",
         "en-US": "Wither spawn sounds"
     },
-    "notify_friends": {
+    "notify_friends.name": {
         "de-DE": "Freunde benachrichtigen",
         "en-US": "Notify friends"
     },
