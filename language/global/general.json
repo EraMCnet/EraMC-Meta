@@ -447,6 +447,10 @@
         "de-DE": "Dollar",
         "en-US": "Dollar"
     },
+    "CURRENCY.ca-money": {
+        "de-DE": "Dollar",
+        "en-US": "Dollar"
+    },
     "CURRENCY.smp-gems": {
         "de-DE": "Gems",
         "en-US": "Gems"
