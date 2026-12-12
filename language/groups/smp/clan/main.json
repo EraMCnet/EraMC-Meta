@@ -35,6 +35,10 @@
         "de-DE": "[grey]Du bist [red]in keinem</color> Clan!</color>",
         "en-US": "[grey]You are [red]not in</color> a clan!</color>"
     },
+    "CLAN.command.create.error.name.formatting": {
+        "de-DE": "[grey]Dein [era_purple]Clan Name</color> enthält [red]ungültige Formatierungen</color>!</color>",
+        "en-US": "[grey]Your [era_purple]clan name</color> contains [red]invalid formatting</color>!</color>"
+    },
     "CLAN.command.delete.error.not.owner": {
         "de-DE": "[grey]Du bist [red]nicht der</color> Clan Leader!</color>",
         "en-US": "[grey]You are [red]not the</color> clan leader!</color>"
