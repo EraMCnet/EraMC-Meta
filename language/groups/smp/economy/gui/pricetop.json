@@ -16,16 +16,16 @@
         "en-US": "<br><!i>[grey]  Most expensive first</color><br><!i>[blue]> Least expensive first</color><br><br><!i>[blue]ᴄʟɪᴄᴋ ᴛᴏ ꜱᴏʀᴛ</color>"
     },
     "GUI.trend": {
-        "de-DE": "<!i>[grey]Heute  [up] gestiegen   [down] gefallen</color><br><br><!i>[grey][era_purple][ARROW]</color> Klicke, um die Preise zu aktualisieren.</color><br>",
-        "en-US": "<!i>[grey]Today  [up] up   [down] down</color><br><br><!i>[grey][era_purple][ARROW]</color> Click to refresh prices.</color><br>"
+        "de-DE": "<!i>[grey]Prognose für 6 h: [up] steigt   [down] fällt</color><br><br><!i>[grey][era_purple][ARROW]</color> Klicke, um die Preise zu aktualisieren.</color><br>",
+        "en-US": "<!i>[grey]6h forecast: [up] rising   [down] falling</color><br><br><!i>[grey][era_purple][ARROW]</color> Click to refresh prices.</color><br>"
     },
     "GUI.unit": {
-        "de-DE": "<!i>[grey][green][ROUNDDOT]</color> Stückpreis  [green]$[money]</color></color>",
-        "en-US": "<!i>[grey][green][ROUNDDOT]</color> Unit price  [green]$[money]</color></color>"
+        "de-DE": "<!i>[grey][green][ROUNDDOT]</color> Stückpreis: [green]$[money]</color></color>",
+        "en-US": "<!i>[grey][green][ROUNDDOT]</color> Unit price: [green]$[money]</color></color>"
     },
     "GUI.stack": {
-        "de-DE": "<!i>[grey][green][ROUNDDOT]</color> [amount] Stück  [green]$[money]</color></color>",
-        "en-US": "<!i>[grey][green][ROUNDDOT]</color> [amount] items  [green]$[money]</color></color>"
+        "de-DE": "<!i>[grey][green][ROUNDDOT]</color> [amount] Stück: [green]$[money]</color></color>",
+        "en-US": "<!i>[grey][green][ROUNDDOT]</color> [amount] items: [green]$[money]</color></color>"
     },
     "ITEM.unit": {
         "de-DE": "<!i>[grey]Stück  <white>$[money]</white></color>",
@@ -34,5 +34,9 @@
     "ITEM.stack": {
         "de-DE": "<!i>[grey][amount] Stück  <white>$[money]</white></color>",
         "en-US": "<!i>[grey][amount] items  <white>$[money]</white></color>"
+    },
+    "GUI.forecast": {
+        "de-DE": "<!i>[grey][ROUNDDOT] Stückpreis in 6 h: ≈ <white>$[money]</white></color>",
+        "en-US": "<!i>[grey][ROUNDDOT] Unit price in 6h: ≈ <white>$[money]</white></color>"
     }
 }
