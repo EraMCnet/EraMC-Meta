@@ -1,7 +1,7 @@
 {
     "CLAN.command.create.error.name.length": {
-        "de-DE": "[grey]Der Clan Name darf [red]nicht länger</color> als [era_purple]16 Zeichen</color> sein!</color>",
-        "en-US": "[grey]The clan name [red]can't be longer</color> than [era_purple]16 characters!</color></color>"
+        "de-DE": "[grey]Der Clan Name darf [red]nicht länger</color> als [era_purple]8 Zeichen</color> sein!</color>",
+        "en-US": "[grey]The clan name [red]can't be longer</color> than [era_purple]8 characters!</color></color>"
     },
     "CLAN.command.create.error.tagline.length": {
         "de-DE": "[grey]Die Clan Tagline darf [red]nicht länger</color> als [era_purple]8 Zeichen</color> sein!</color>",

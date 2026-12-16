@@ -1,22 +1,82 @@
 {
+    "GUI.title": {
+        "de-DE": "<!i>Marktpreise",
+        "en-US": "<!i>Market prices"
+    },
     "GUI.nav.item.sort.name": {
-        "de-DE": "<!i>[orange]ꜱᴏʀᴛɪᴇʀᴇɴ</color>",
-        "en-US": "<!i>[orange]ꜱᴏʀᴛɪᴇʀᴇɴ</color>"
+        "de-DE": "<!i>[orange]Sortierung</color>",
+        "en-US": "<!i>[orange]Sort order</color>"
+    },
+    "GUI.nav.item.sort.demand": {
+        "de-DE": "<!i>[orange]› Höchster Nachfragebonus</color><br><!i>[grey]  Höchster Stückpreis</color><br><!i>[grey]  Niedrigster Stückpreis</color><br><br><!i>[orange]Klicken zum Wechseln</color>",
+        "en-US": "<!i>[orange]› Highest demand bonus</color><br><!i>[grey]  Highest unit price</color><br><!i>[grey]  Lowest unit price</color><br><br><!i>[orange]Click to change</color>"
     },
     "GUI.nav.item.sort.most": {
-        "de-DE": "<i:false><br><i:false>[orange]> Höchste zuerst<br><i:false>[grey]  Niedrigste zuerst<br><br><i:false>[orange]ᴢᴜᴍ ꜱᴏʀᴛɪᴇʀᴇɴ ᴋʟɪᴄᴋᴇɴ",
-        "en-US": "<i:false><br><i:false>[orange]> Most first<br><i:false>[grey]  Lowest first<br><br><i:false>[orange]ᴄʟɪᴄᴋ ᴛᴏ ꜱᴏʀᴛ"
+        "de-DE": "<!i>[grey]  Höchster Nachfragebonus</color><br><!i>[orange]› Höchster Stückpreis</color><br><!i>[grey]  Niedrigster Stückpreis</color><br><br><!i>[orange]Klicken zum Wechseln</color>",
+        "en-US": "<!i>[grey]  Highest demand bonus</color><br><!i>[orange]› Highest unit price</color><br><!i>[grey]  Lowest unit price</color><br><br><!i>[orange]Click to change</color>"
     },
     "GUI.nav.item.sort.least": {
-        "de-DE": "<i:false><br><i:false>[grey]  Höchste zuerst<br><i:false>[orange]> Niedrigste zuerst<br><br><i:false>[orange]ᴢᴜᴍ ꜱᴏʀᴛɪᴇʀᴇɴ ᴋʟɪᴄᴋᴇɴ",
-        "en-US": "<i:false><br><i:false>[grey]  Most first<br><i:false>[orange]> Lowest first<br><br><i:false>[orange]ᴄʟɪᴄᴋ ᴛᴏ ꜱᴏʀᴛ"
+        "de-DE": "<!i>[grey]  Höchster Nachfragebonus</color><br><!i>[grey]  Höchster Stückpreis</color><br><!i>[orange]› Niedrigster Stückpreis</color><br><br><!i>[orange]Klicken zum Wechseln</color>",
+        "en-US": "<!i>[grey]  Highest demand bonus</color><br><!i>[grey]  Highest unit price</color><br><!i>[orange]› Lowest unit price</color><br><br><!i>[orange]Click to change</color>"
+    },
+    "GUI.refresh.name": {
+        "de-DE": "<!i>[orange]Preise aktualisieren</color>",
+        "en-US": "<!i>[orange]Refresh prices</color>"
+    },
+    "GUI.refresh.lore": {
+        "de-DE": "<!i>[grey]Gefragte Waren schimmern. Ihr Bonus</color><br><!i>[grey]sinkt mit jedem Verkauf.</color><br><!i>[grey]Der Stackpreis berücksichtigt das bereits.</color><br><br><!i>[grey]Die Vorschau für 6 Stunden gilt, wenn</color><br><!i>[grey]niemand dieses Item verkauft.</color>",
+        "en-US": "<!i>[grey]Glowing items are in demand. Each</color><br><!i>[grey]sale reduces the bonus.</color><br><!i>[grey]The stack price already accounts for this.</color><br><br><!i>[grey]The 6-hour forecast assumes nobody</color><br><!i>[grey]sells this item in the meantime.</color>"
     },
     "ITEM.lore": {
-        "de-DE": "<br><!i>[grey][orange][ROUNDDOT]</color> Dieses [orange]Item</color> ist aktuell [yellow]$[worth]</color> Wert!</color><br>",
-        "en-US": "<br><!i>[grey][orange][ROUNDDOT]</color> This [orange]item</color> is currently worth [yellow]$[worth]</color>!</color><br>"
+        "de-DE": "<!i>[grey]Pro Stück  [yellow]$[worth]</color></color>",
+        "en-US": "<!i>[grey]Per item  [yellow]$[worth]</color></color>"
     },
-    "GUI.title": {
-        "de-DE": "<!i>Item Preise",
-        "en-US": "<!i>Item Prices"
+    "ITEM.stack": {
+        "de-DE": "<!i>[grey]Für [amount] Stück  [green]$[money]</color></color>",
+        "en-US": "<!i>[grey]For [amount] items  [green]$[money]</color></color>"
+    },
+    "ITEM.forecast": {
+        "de-DE": "<!i>[grey]In 6 h ohne Verkäufe  [yellow]$[money]</color></color>",
+        "en-US": "<!i>[grey]In 6h without sales  [yellow]$[money]</color></color>"
+    },
+    "ITEM.demand.rising": {
+        "de-DE": "<!i>[orange][theme]</color> [green]+[bonus] %</color> [grey]↗ Nachfrage steigt</color>",
+        "en-US": "<!i>[orange][theme]</color> [green]+[bonus]%</color> [grey]↗ Demand rising</color>"
+    },
+    "ITEM.demand.falling": {
+        "de-DE": "<!i>[orange][theme]</color> [green]+[bonus] %</color> [grey]↘ Nachfrage klingt ab</color>",
+        "en-US": "<!i>[orange][theme]</color> [green]+[bonus]%</color> [grey]↘ Demand easing</color>"
+    },
+    "THEME.BUILDING": {
+        "de-DE": "Bauboom",
+        "en-US": "Building boom"
+    },
+    "THEME.HARVEST": {
+        "de-DE": "Erntefest",
+        "en-US": "Harvest festival"
+    },
+    "THEME.NETHER": {
+        "de-DE": "Netherausbau",
+        "en-US": "Nether expansion"
+    },
+    "THEME.HARBOR": {
+        "de-DE": "Hafenmarkt",
+        "en-US": "Harbor market"
+    },
+    "THEME.WORKSHOP": {
+        "de-DE": "Werkstatt",
+        "en-US": "Workshop"
+    },
+    "THEME.TEXTILES": {
+        "de-DE": "Färberei",
+        "en-US": "Dye works"
+    },
+    "THEME.EXPEDITION": {
+        "de-DE": "Expedition",
+        "en-US": "Expedition"
+    },
+    "THEME.ALCHEMY": {
+        "de-DE": "Braukunst",
+        "en-US": "Brewing"
     }
 }
