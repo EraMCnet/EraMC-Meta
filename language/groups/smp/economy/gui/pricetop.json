@@ -3,53 +3,29 @@
         "de-DE": "<!i>Marktpreise",
         "en-US": "<!i>Market prices"
     },
-    "GUI.orders": {
-        "de-DE": "<!i>[green]Marktaufträge</color>",
-        "en-US": "<!i>[green]Market orders</color>"
-    },
-    "GUI.orders.lore": {
-        "de-DE": "<!i>[grey]Offene Aufträge inkl. +[bonus] %</color><br><!i>[grey]Restmenge für alle Spieler</color><br><!i>[grey]Verkauf mit [green]/sell</color></color>",
-        "en-US": "<!i>[grey]Open orders include +[bonus]%</color><br><!i>[grey]Quantity shared by all players</color><br><!i>[grey]Sell using [green]/sell</color></color>"
-    },
-    "GUI.refresh": {
-        "de-DE": "<!i>[green]Preise aktualisieren</color>",
-        "en-US": "<!i>[green]Refresh prices</color>"
+    "GUI.sort": {
+        "de-DE": "<!i>[blue]ꜱᴏʀᴛɪᴇʀᴇɴ</color>",
+        "en-US": "<!i>[blue]ꜱᴏʀᴛ</color>"
     },
     "GUI.most": {
-        "de-DE": "<!i>[green]Teuerste zuerst</color>",
-        "en-US": "<!i>[green]Highest price first</color>"
+        "de-DE": "<br><!i>[blue]> Teuerste zuerst</color><br><!i>[grey]  Günstigste zuerst</color><br><br><!i>[blue]ᴢᴜᴍ ꜱᴏʀᴛɪᴇʀᴇɴ ᴋʟɪᴄᴋᴇɴ</color>",
+        "en-US": "<br><!i>[blue]> Most expensive first</color><br><!i>[grey]  Least expensive first</color><br><br><!i>[blue]ᴄʟɪᴄᴋ ᴛᴏ ꜱᴏʀᴛ</color>"
     },
     "GUI.least": {
-        "de-DE": "<!i>[green]Günstigste zuerst</color>",
-        "en-US": "<!i>[green]Lowest price first</color>"
+        "de-DE": "<br><!i>[grey]  Teuerste zuerst</color><br><!i>[blue]> Günstigste zuerst</color><br><br><!i>[blue]ᴢᴜᴍ ꜱᴏʀᴛɪᴇʀᴇɴ ᴋʟɪᴄᴋᴇɴ</color>",
+        "en-US": "<br><!i>[grey]  Most expensive first</color><br><!i>[blue]> Least expensive first</color><br><br><!i>[blue]ᴄʟɪᴄᴋ ᴛᴏ ꜱᴏʀᴛ</color>"
     },
-    "GUI.sort": {
-        "de-DE": "<!i>[grey]Klick zum Umkehren</color>",
-        "en-US": "<!i>[grey]Click to reverse</color>"
+    "GUI.trend": {
+        "de-DE": "<!i>[grey]Heute  [up] gestiegen   [down] gefallen</color><br><br><!i>[grey][era_purple][ARROW]</color> Klicke, um die Preise zu aktualisieren.</color><br>",
+        "en-US": "<!i>[grey]Today  [up] up   [down] down</color><br><br><!i>[grey][era_purple][ARROW]</color> Click to refresh prices.</color><br>"
     },
-    "GUI.previous": {
-        "de-DE": "<!i>[green]Zurück</color>",
-        "en-US": "<!i>[green]Previous page</color>"
+    "GUI.unit": {
+        "de-DE": "<!i>[grey][green][ROUNDDOT]</color> Stückpreis  [green]$[money]</color></color>",
+        "en-US": "<!i>[grey][green][ROUNDDOT]</color> Unit price  [green]$[money]</color></color>"
     },
-    "GUI.next": {
-        "de-DE": "<!i>[green]Weiter</color>",
-        "en-US": "<!i>[green]Next page</color>"
-    },
-    "GUI.page": {
-        "de-DE": "<!i>[grey]Seite [page] / [pages]</color>",
-        "en-US": "<!i>[grey]Page [page] / [pages]</color>"
-    },
-    "GUI.forecast.show": {
-        "de-DE": "<!i>[green]6-Stunden-Prognose anzeigen</color>",
-        "en-US": "<!i>[green]Show 6-hour forecast</color>"
-    },
-    "GUI.forecast.hide": {
-        "de-DE": "<!i>[green]6-Stunden-Prognose ausblenden</color>",
-        "en-US": "<!i>[green]Hide 6-hour forecast</color>"
-    },
-    "GUI.forecast.lore": {
-        "de-DE": "<!i>[grey][up] steigt   [down] fällt   → fast gleich</color><br><!i>[grey]Ohne weitere Verkäufe in den nächsten 6 h</color>",
-        "en-US": "<!i>[grey][up] rising   [down] falling   → steady</color><br><!i>[grey]Assumes no sales for the next 6h</color>"
+    "GUI.stack": {
+        "de-DE": "<!i>[grey][green][ROUNDDOT]</color> [amount] Stück  [green]$[money]</color></color>",
+        "en-US": "<!i>[grey][green][ROUNDDOT]</color> [amount] items  [green]$[money]</color></color>"
     },
     "ITEM.unit": {
         "de-DE": "<!i>[grey]Stück  <white>$[money]</white></color>",
@@ -58,21 +34,5 @@
     "ITEM.stack": {
         "de-DE": "<!i>[grey][amount] Stück  <white>$[money]</white></color>",
         "en-US": "<!i>[grey][amount] items  <white>$[money]</white></color>"
-    },
-    "ITEM.forecast": {
-        "de-DE": "<!i>[grey]In 6 h ohne Verkäufe  <white>$[money]</white></color>",
-        "en-US": "<!i>[grey]In 6h without sales  <white>$[money]</white></color>"
-    },
-    "ORDER.open": {
-        "de-DE": "<!i>[green]+[bonus] %</color> [grey]· [left] offen · [time]</color>",
-        "en-US": "<!i>[green]+[bonus]%</color> [grey]· [left] left · [time]</color>"
-    },
-    "ORDER.filled": {
-        "de-DE": "<!i>[grey]Auftrag erfüllt</color>",
-        "en-US": "<!i>[grey]Order filled</color>"
-    },
-    "ORDER.capped": {
-        "de-DE": "<!i>[grey]Höchstpreis erreicht</color>",
-        "en-US": "<!i>[grey]Price cap reached</color>"
     }
 }

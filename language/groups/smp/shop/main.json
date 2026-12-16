@@ -3,10 +3,6 @@
         "de-DE": "[grey]Du hast [era_purple][amount]</color> Items für [green]$[money]</color> verkauft.</color>",
         "en-US": "[grey]You sold [era_purple][amount]</color> items for [green]$[money]</color>."
     },
-    "SELL.sell.order": {
-        "de-DE": "[grey][amount] Items für [green]$[money]</color> verkauft, inkl. [green]$[bonus]</color> Auftragsbonus.</color>",
-        "en-US": "[grey]Sold [amount] items for [green]$[money]</color>, including [green]$[bonus]</color> order bonus.</color>"
-    },
     "SELL.sell.nothing": {
         "de-DE": "[grey]Du hast [red]keine</color> Items verkauft.</color>",
         "en-US": "[grey]You sold [red]no</color> items.</color>"
