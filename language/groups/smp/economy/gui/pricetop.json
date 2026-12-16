@@ -40,16 +40,16 @@
         "en-US": "<!i>[grey]Page [page] / [pages]</color>"
     },
     "GUI.forecast.show": {
-        "de-DE": "<!i>[green]Vorschau einblenden</color>",
-        "en-US": "<!i>[green]Show forecast</color>"
+        "de-DE": "<!i>[green]6-Stunden-Prognose anzeigen</color>",
+        "en-US": "<!i>[green]Show 6-hour forecast</color>"
     },
     "GUI.forecast.hide": {
-        "de-DE": "<!i>[green]Vorschau ausblenden</color>",
-        "en-US": "<!i>[green]Hide forecast</color>"
+        "de-DE": "<!i>[green]6-Stunden-Prognose ausblenden</color>",
+        "en-US": "<!i>[green]Hide 6-hour forecast</color>"
     },
     "GUI.forecast.lore": {
-        "de-DE": "<!i>[grey]Preis in 6 h ohne Verkäufe</color>",
-        "en-US": "<!i>[grey]Price in 6h without sales</color>"
+        "de-DE": "<!i>[grey][up] steigt   [down] fällt   → fast gleich</color><br><!i>[grey]Ohne weitere Verkäufe in den nächsten 6 h</color>",
+        "en-US": "<!i>[grey][up] rising   [down] falling   → steady</color><br><!i>[grey]Assumes no sales for the next 6h</color>"
     },
     "ITEM.unit": {
         "de-DE": "<!i>[grey]Stück  <white>$[money]</white></color>",
@@ -60,8 +60,8 @@
         "en-US": "<!i>[grey][amount] items  <white>$[money]</white></color>"
     },
     "ITEM.forecast": {
-        "de-DE": "<!i>[grey]In 6 h  $[money]</color>",
-        "en-US": "<!i>[grey]In 6h  $[money]</color>"
+        "de-DE": "<!i>[grey]In 6 h ohne Verkäufe  <white>$[money]</white></color>",
+        "en-US": "<!i>[grey]In 6h without sales  <white>$[money]</white></color>"
     },
     "ORDER.open": {
         "de-DE": "<!i>[green]+[bonus] %</color> [grey]· [left] offen · [time]</color>",

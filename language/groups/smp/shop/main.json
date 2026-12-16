@@ -12,8 +12,8 @@
         "en-US": "[grey]You sold [red]no</color> items.</color>"
     },
     "COMMAND.worth": {
-        "de-DE": "[grey]Der Wert von [green][item]</color> beträgt [green]$[money]</color>.",
-        "en-US": "[grey]The worth of [green][item]</color> is [green]$[money]</color>."
+        "de-DE": "[grey][item]  <white>$[money]</white></color>",
+        "en-US": "[grey][item]  <white>$[money]</white></color>"
     },
     "COMMAND.worth.notfound": {
         "de-DE": "[grey]Das Item [red][item]</color> hat [darker_red]keinen Wert!</color></color>",
