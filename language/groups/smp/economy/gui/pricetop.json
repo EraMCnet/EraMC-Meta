@@ -28,12 +28,12 @@
         "en-US": "<!i>[grey][green][ROUNDDOT]</color> [amount] items: [green]$[money]</color></color>"
     },
     "ITEM.unit": {
-        "de-DE": "<!i>[grey]Stück  <white>$[money]</white></color>",
-        "en-US": "<!i>[grey]Each  <white>$[money]</white></color>"
+        "de-DE": "<!i><color:#888893>Wert: <color:#B8B8C2>$[money]</color></color>",
+        "en-US": "<!i><color:#888893>Worth: <color:#B8B8C2>$[money]</color></color>"
     },
     "ITEM.stack": {
-        "de-DE": "<!i>[grey][amount] Stück  <white>$[money]</white></color>",
-        "en-US": "<!i>[grey][amount] items  <white>$[money]</white></color>"
+        "de-DE": "<!i><color:#888893>[amount] Stück: <color:#B8B8C2>$[money]</color></color>",
+        "en-US": "<!i><color:#888893>[amount] items: <color:#B8B8C2>$[money]</color></color>"
     },
     "GUI.forecast": {
         "de-DE": "<!i>[grey][ROUNDDOT] Stückpreis in 6 h: ≈ <white>$[money]</white></color>",
