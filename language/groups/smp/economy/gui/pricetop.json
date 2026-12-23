@@ -23,6 +23,10 @@
         "de-DE": "<!i>[grey][green][ROUNDDOT]</color> Stückpreis: [green]$[money]</color></color>",
         "en-US": "<!i>[grey][green][ROUNDDOT]</color> Unit price: [green]$[money]</color></color>"
     },
+    "GUI.paused": {
+        "de-DE": "<!i>[grey]Ankauf pausiert</color>",
+        "en-US": "<!i>[grey]Buyback paused</color>"
+    },
     "GUI.stack": {
         "de-DE": "<!i>[grey][green][ROUNDDOT]</color> [amount] Stück: [green]$[money]</color></color>",
         "en-US": "<!i>[grey][green][ROUNDDOT]</color> [amount] items: [green]$[money]</color></color>"

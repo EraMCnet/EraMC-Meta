@@ -19,6 +19,10 @@
         "de-DE": "[grey]Die eingegebene Zahl ist [red]ungültig!</color></color>",
         "en-US": "[grey]The entered number is [red]invalid!</color></color>"
     },
+    "PAY.error.unconfirmed": {
+        "de-DE": "[grey]Die Zahlung konnte nicht bestätigt werden. Prüfe deinen Kontostand vor einem neuen Versuch.</color>",
+        "en-US": "[grey]The payment could not be confirmed. Check your balance before trying again.</color>"
+    },
     "PAY.success": {
         "de-DE": "[grey]Du hast [era_purple][player]</color> [green]erfolgreich</color> [yellow]$[amount]</color> überwiesen!</color>",
         "en-US": "[grey]You have [green]successfully</color> payed [era_purple][player]</color> [yellow]$[amount]!</color></color>"

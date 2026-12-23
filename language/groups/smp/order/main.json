@@ -1,0 +1,6 @@
+{
+    "ERROR.price.invalid": {
+        "de-DE": "[grey]Der angegebene [mint_green_light]Preis</color> ist [red]ungültig!</color></color>",
+        "en-US": "[grey]The specified [mint_green_light]price</color> is [red]invalid!</color></color>"
+    }
+}

@@ -7,9 +7,61 @@
         "de-DE": "[grey]Du hast [red]keine</color> Items verkauft.</color>",
         "en-US": "[grey]You sold [red]no</color> items.</color>"
     },
+    "SELL.gui.title": {
+        "de-DE": "<!i>Items verkaufen",
+        "en-US": "<!i>Sell items"
+    },
+    "SELL.gui.select": {
+        "de-DE": "<!i>[grey]Klick zum Auswählen</color>",
+        "en-US": "<!i>[grey]Click to select</color>"
+    },
+    "SELL.gui.selected": {
+        "de-DE": "<!i>[green]Ausgewählt</color>",
+        "en-US": "<!i>[green]Selected</color>"
+    },
+    "SELL.gui.confirm": {
+        "de-DE": "<!i>[green]Verkauf bestätigen</color>",
+        "en-US": "<!i>[green]Confirm sale</color>"
+    },
+    "SELL.gui.confirm.lore": {
+        "de-DE": "<!i>[grey]Ausgewählte Items: [amount]</color>",
+        "en-US": "<!i>[grey]Selected items: [amount]</color>"
+    },
+    "SELL.gui.changed": {
+        "de-DE": "[grey]Dein Inventar hat sich geändert. Öffne /sell erneut.</color>",
+        "en-US": "[grey]Your inventory changed. Open /sell again.</color>"
+    },
+    "SELL.recovery.pending": {
+        "de-DE": "[grey]Ein Verkauf ist noch offen. /sell setzt ihn fort.</color>",
+        "en-US": "[grey]A sale is still pending. Use /sell to resume it.</color>"
+    },
+    "SELL.recovery.save_unavailable": {
+        "de-DE": "[grey]Verkäufe sind gerade deaktiviert. Deine Items bleiben im Inventar.</color>",
+        "en-US": "[grey]Sales are currently disabled. Your items are still in your inventory.</color>"
+    },
+    "SELL.recovery.full": {
+        "de-DE": "[grey]Restliche Items sind hinterlegt. Mach Platz und nutze /sell zur Abholung.</color>",
+        "en-US": "[grey]Remaining items are held for you. Make room and use /sell to collect them.</color>"
+    },
+    "SELL.recovery.other_server": {
+        "de-DE": "[grey]Setze deinen offenen Verkauf auf dem ursprünglichen Markt fort.</color>",
+        "en-US": "[grey]Resume your pending sale on its original market.</color>"
+    },
     "COMMAND.worth": {
         "de-DE": "[grey][item]  <white>$[money]</white></color>",
         "en-US": "[grey][item]  <white>$[money]</white></color>"
+    },
+    "COMMAND.worth.paused": {
+        "de-DE": "[grey][item]: Ankauf pausiert</color>",
+        "en-US": "[grey][item]: Buyback paused</color>"
+    },
+    "SELL.return.unsupported": {
+        "de-DE": "[grey][amount] Items zurückgegeben. Der Markt kauft diese Items nicht an.</color>",
+        "en-US": "[grey]Returned [amount] items. The market does not buy these items.</color>"
+    },
+    "SELL.return.limit": {
+        "de-DE": "[grey][amount] Items zurückgegeben. Der Markt nimmt diese Menge gerade nicht ab.</color>",
+        "en-US": "[grey]Returned [amount] items. The market cannot buy this quantity right now.</color>"
     },
     "COMMAND.worth.notfound": {
         "de-DE": "[grey]Das Item [red][item]</color> hat [darker_red]keinen Wert!</color></color>",
