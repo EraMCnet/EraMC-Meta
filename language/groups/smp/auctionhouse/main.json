@@ -51,6 +51,14 @@
         "de-DE": "<i:false>[blue]ᴀᴋᴛᴜᴀʟʟɪꜱɪᴇʀᴇɴ",
         "en-US": "<i:false>[blue]ᴜᴘᴅᴀᴛᴇ"
     },
+    "AH.nav.history.name": {
+        "de-DE": "<!i>[green]ᴠᴇʀʟᴀᴜꜰ",
+        "en-US": "<!i>[green]ʜɪꜱᴛᴏʀʏ"
+    },
+    "AH.nav.history.lore": {
+        "de-DE": "<br><!i>[grey][green][ROUNDDOT]</color> Klicke, um deinen [green]Verlauf</color> im [green]Auktionshaus</color> anzusehen</color><br>",
+        "en-US": "<br><!i>[grey][green][ROUNDDOT]</color> Click to view your [green]history</color> in the [green]Auction House</color></color><br>"
+    },
     "AH.item.buy.error.own.item": {
         "de-DE": "[grey]Du kannst [red]nicht</color> dein eigenes Item kaufen!</color>",
         "en-US": "[grey]You [red]cannot</color> buy your own item!</color>"
