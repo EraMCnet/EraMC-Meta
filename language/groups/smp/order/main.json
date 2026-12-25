@@ -6,5 +6,9 @@
     "ERROR.price.invalid": {
         "de-DE": "[grey]Der angegebene [mint_green_light]Preis</color> ist [red]ungültig!</color></color>",
         "en-US": "[grey]The specified [mint_green_light]price</color> is [red]invalid!</color></color>"
+    },
+    "ORDER.alert": {
+        "de-DE": "<br>[grey][prefix] [mint_green_dark][player]</color> möchte [mint_green_light][amount]x</color> [mint_green_dark][item]</color> haben! Dieser Spieler zahlt [mint_green_dark]$[price] pro [paytype]</color>!</color><br>",
+        "en-US": "<br>[grey][prefix] [mint_green_dark][player]</color> wants [mint_green_light][amount]x</color> [mint_green_dark][item]</color>! They are paying [mint_green_dark]$[price] per [paytype]</color>!</color><br>"
     }
 }
