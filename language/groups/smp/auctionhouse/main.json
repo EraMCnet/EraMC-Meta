@@ -68,8 +68,8 @@
         "en-US": "<i:false><br><i:false>[blue][ROUNDDOT][grey] Click to update the page<br><i:false>"
     },
     "AH.nav.info.item.limit.name": {
-        "de-DE": "<!i>[pastel_red]ɪᴛᴇᴍ ʟɪᴍɪᴛ",
-        "en-US": "<!i>[pastel_red]ɪᴛᴇᴍ ʟɪᴍɪᴛ"
+        "de-DE": "<!i>[darker_red]ɪᴛᴇᴍ ʟɪᴍɪᴛ",
+        "en-US": "<!i>[darker_red]ɪᴛᴇᴍ ʟɪᴍɪᴛ"
     },
     "AH.nav.info.item.limit.lore": {
         "de-DE": "<br><!i>[grey][green][ROUNDDOT]</color> Du hast aktuell [green][active-items]</color> / [yellow][limit]</color> Items im [green]Auktionshaus.<br><br><!i>[grey][green][ARROW]</color> Verkaufe Items mit [green]/ah sell</color><br>",
