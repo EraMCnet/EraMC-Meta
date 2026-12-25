@@ -27,22 +27,6 @@
         "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Klicke, um deinen Bestellverlauf anzusehen.</color><br>",
         "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Click to view your order history.</color><br>"
     },
-    "ORDER.nav.create.name": {
-        "de-DE": "<!i>[sky_blue]ʙᴇꜱᴛᴇʟʟᴇɴ</color>",
-        "en-US": "<!i>[sky_blue]ᴘʟᴀᴄᴇ ᴀɴ ᴏʀᴅᴇʀ</color>"
-    },
-    "ORDER.nav.create.lore": {
-        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Erstelle eine Bestellung mit [sky_blue]/order create</color>.</color><br>",
-        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Place an order with [sky_blue]/order create</color>.</color><br>"
-    },
-    "ORDER.nav.refresh.name": {
-        "de-DE": "<!i>[sky_blue]ᴀᴋᴛᴜᴀʟɪꜱɪᴇʀᴇɴ</color>",
-        "en-US": "<!i>[sky_blue]ʀᴇꜰʀᴇꜱʜ</color>"
-    },
-    "ORDER.nav.refresh.lore": {
-        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Klicke, um die Seite zu aktualisieren.</color><br>",
-        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Click to refresh the page.</color><br>"
-    },
     "ORDER.nav.sort.name": {
         "de-DE": "<!i>[sky_blue]ꜱᴏʀᴛɪᴇʀᴇɴ</color>",
         "en-US": "<!i>[sky_blue]ꜱᴏʀᴛ</color>"
@@ -70,10 +54,6 @@
     "ORDER.time": {
         "de-DE": "[days] T. [hours] Std. [minutes] Min.",
         "en-US": "[days]d [hours]h [minutes]m"
-    },
-    "ORDER.command.create.usage": {
-        "de-DE": "[grey]Erstelle eine Bestellung mit [sky_blue]/order create [Item] [Menge] [Preis] [piece|stack|total]</color>.<br>Der Preis gilt pro [sky_blue]Stück</color>, pro [sky_blue]Stack</color> oder für die [sky_blue]gesamte Menge</color>.</color>",
-        "en-US": "[grey]Place an order with [sky_blue]/order create [item] [amount] [price] [piece|stack|total]</color>.<br>Set the price per [sky_blue]item</color>, per [sky_blue]stack</color> or for the [sky_blue]entire order</color>.</color>"
     },
     "ERROR.item.unavailable": {
         "de-DE": "[grey]Dieses Item kann nicht bestellt werden.</color>",
@@ -143,10 +123,6 @@
         "de-DE": "[grey]Die Bestellung hat sich [red]geändert</color>. Du kannst deine Items im [sky_blue]Bestellverlauf</color> abholen.</color>",
         "en-US": "[grey]The order has [red]changed</color>. You can collect your items from your [sky_blue]order history</color>.</color>"
     },
-    "ORDER.gui.details.title": {
-        "de-DE": "<!i>[grey]Bestellung</color>",
-        "en-US": "<!i>[grey]Order</color>"
-    },
     "ORDER.nav.sort.newest.lore": {
         "de-DE": "<i:false><br><i:false>[sky_blue]> Neueste zuerst</color><br><i:false>[grey]  Älteste zuerst</color><br><i:false>[grey]  Höchster Stückpreis</color><br><i:false>[grey]  Niedrigster Stückpreis</color><br><br><i:false>[sky_blue]ᴢᴜᴍ ꜱᴏʀᴛɪᴇʀᴇɴ ᴋʟɪᴄᴋᴇɴ</color>",
         "en-US": "<i:false><br><i:false>[sky_blue]> Newest first</color><br><i:false>[grey]  Oldest first</color><br><i:false>[grey]  Highest unit price</color><br><i:false>[grey]  Lowest unit price</color><br><br><i:false>[sky_blue]ᴄʟɪᴄᴋ ᴛᴏ ꜱᴏʀᴛ</color>"
@@ -171,52 +147,28 @@
         "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Du hast aktuell [sky_blue][active]</color> / [yellow][limit]</color> offene Bestellungen.</color><br><br><!i>[grey][sky_blue][ARROW]</color> Bestelle Items mit [sky_blue]/order create</color>.</color><br>",
         "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> You currently have [sky_blue][active]</color> / [yellow][limit]</color> open orders.</color><br><br><!i>[grey][sky_blue][ARROW]</color> Place orders with [sky_blue]/order create</color>.</color><br>"
     },
-    "ORDER.nav.deliver.name": {
-        "de-DE": "<!i>[sky_blue]ɪᴛᴇᴍꜱ ʟɪᴇꜰᴇʀɴ</color>",
-        "en-US": "<!i>[sky_blue]ᴅᴇʟɪᴠᴇʀ ɪᴛᴇᴍꜱ</color>"
-    },
-    "ORDER.nav.deliver.lore": {
-        "de-DE": "<br><!i>[grey][sky_blue][ARROW]</color> Klicke, um [sky_blue]so viele passende Items wie möglich</color> zu liefern.</color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Items in [sky_blue]Shulker-Kisten</color> zählen mit.</color><br>",
-        "en-US": "<br><!i>[grey][sky_blue][ARROW]</color> Click to deliver [sky_blue]as many matching items as possible</color>.</color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Items inside [sky_blue]Shulker Boxes</color> count towards the delivery.</color><br>"
-    },
-    "ORDER.nav.stack.name": {
-        "de-DE": "<!i>[sky_blue]ᴇɪɴᴇɴ ꜱᴛᴀᴄᴋ ʟɪᴇꜰᴇʀɴ</color>",
-        "en-US": "<!i>[sky_blue]ᴅᴇʟɪᴠᴇʀ ᴀ ꜱᴛᴀᴄᴋ</color>"
-    },
-    "ORDER.nav.stack.lore": {
-        "de-DE": "<br><!i>[grey][sky_blue][ARROW]</color> Klicke, um [sky_blue]bis zu einen Stack</color> zu liefern.</color><br>",
-        "en-US": "<br><!i>[grey][sky_blue][ARROW]</color> Click to deliver [sky_blue]up to one stack</color>.</color><br>"
-    },
-    "ORDER.nav.claim.name": {
-        "de-DE": "<!i>[sky_blue]ɪᴛᴇᴍꜱ ᴀʙʜᴏʟᴇɴ</color>",
-        "en-US": "<!i>[sky_blue]ᴄᴏʟʟᴇᴄᴛ ɪᴛᴇᴍꜱ</color>"
-    },
-    "ORDER.nav.claim.lore": {
-        "de-DE": "<br><!i>[grey][sky_blue][ARROW]</color> Klicke, um [sky_blue]gelieferte Items</color> abzuholen.</color><br>",
-        "en-US": "<br><!i>[grey][sky_blue][ARROW]</color> Click to collect [sky_blue]delivered items</color>.</color><br>"
-    },
-    "ORDER.nav.cancel.name": {
-        "de-DE": "<!i>[sky_blue]ʙᴇꜱᴛᴇʟʟᴜɴɢ ᴀʙʙʀᴇᴄʜᴇɴ</color>",
-        "en-US": "<!i>[sky_blue]ᴄᴀɴᴄᴇʟ ᴏʀᴅᴇʀ</color>"
-    },
-    "ORDER.nav.cancel.lore": {
-        "de-DE": "<br><!i>[grey][sky_blue][ARROW]</color> Klicke, um die Bestellung [red]abzubrechen</color>.</color><br>",
-        "en-US": "<br><!i>[grey][sky_blue][ARROW]</color> Click to [red]cancel</color> the order.</color><br>"
-    },
     "ORDER.back.lore": {
         "de-DE": "<br><!i>[grey][sky_blue][ARROW]</color> Klicke, um zu den [sky_blue]Bestellungen</color> zurückzukehren.</color><br>",
         "en-US": "<br><!i>[grey][sky_blue][ARROW]</color> Click to return to [sky_blue]Orders</color>.</color><br>"
-    },
-    "ORDER.back.list.lore": {
-        "de-DE": "<br><!i>[grey][sky_blue][ARROW]</color> Klicke, um zur [sky_blue]Übersicht</color> zurückzukehren.</color><br>",
-        "en-US": "<br><!i>[grey][sky_blue][ARROW]</color> Click to return to the [sky_blue]order list</color>.</color><br>"
     },
     "ERROR.create.limit": {
         "de-DE": "[grey]Du hast das Limit von [red][limit]</color> offenen [sky_blue]Bestellungen</color> erreicht!</color>",
         "en-US": "[grey]You have reached the limit of [red][limit]</color> open [sky_blue]orders</color>!</color>"
     },
-    "ORDER.item.action.details": {
-        "de-DE": "<br><!i>[grey][sky_blue][ARROW]</color> Klicke, um die [sky_blue]Bestellung</color> anzusehen.</color><br>",
-        "en-US": "<br><!i>[grey][sky_blue][ARROW]</color> Click to view the [sky_blue]order</color>.</color><br>"
+    "ERROR.transfer.pending": {
+        "de-DE": "[grey]Ein [sky_blue]Bestellvorgang</color> ist noch offen. Öffne [sky_blue]/orders</color> erneut, um ihn fortzusetzen.</color>",
+        "en-US": "[grey]An [sky_blue]order transfer</color> is still pending. Reopen [sky_blue]/orders</color> to resume it.</color>"
+    },
+    "ORDER.item.action.claim": {
+        "de-DE": "<!i>[grey][sky_blue][ARROW]</color> [sky_blue]Linksklick</color> zum Abholen.</color><br>",
+        "en-US": "<!i>[grey][sky_blue][ARROW]</color> [sky_blue]Left-click</color> to collect items.</color><br>"
+    },
+    "ORDER.item.action.cancel": {
+        "de-DE": "<!i>[grey][sky_blue][ARROW]</color> [sky_blue]Rechtsklick</color> zum Abbrechen.</color><br>",
+        "en-US": "<!i>[grey][sky_blue][ARROW]</color> [sky_blue]Right-click</color> to cancel the order.</color><br>"
+    },
+    "ORDER.item.action.deliver": {
+        "de-DE": "<!i>[grey][sky_blue][ARROW]</color> [sky_blue]Linksklick</color> zum direkten Liefern aller passenden Items.</color><br><!i>[grey][sky_blue][ARROW]</color> [sky_blue]Rechtsklick</color> zur Auswahl einzelner Items.</color><br>",
+        "en-US": "<!i>[grey][sky_blue][ARROW]</color> [sky_blue]Left-click</color> to deliver as many matching items as possible.</color><br><!i>[grey][sky_blue][ARROW]</color> [sky_blue]Right-click</color> to select items to deliver.</color><br>"
     }
 }

@@ -1,0 +1,54 @@
+{
+    "ORDER.transfer.deliver.title": {
+        "de-DE": "<!i>[grey]Lieferinventar</color>",
+        "en-US": "<!i>[grey]Delivery inventory</color>"
+    },
+    "ORDER.transfer.claim.title": {
+        "de-DE": "<!i>[grey]Abholinventar</color>",
+        "en-US": "<!i>[grey]Collection inventory</color>"
+    },
+    "ORDER.transfer.back.name": {
+        "de-DE": "<!i>[sky_blue]ᴢᴜʀüᴄᴋ</color>",
+        "en-US": "<!i>[sky_blue]ʙᴀᴄᴋ</color>"
+    },
+    "ORDER.transfer.back.lore": {
+        "de-DE": "<br><!i>[grey][sky_blue][ARROW]</color> Klicke, um zur [sky_blue]Übersicht</color> zurückzukehren.</color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ARROW]</color> Click to return to the [sky_blue]order list</color>.</color><br>"
+    },
+    "ORDER.transfer.deliver.name": {
+        "de-DE": "<!i>[sky_blue]ʟɪᴇꜰᴇʀᴜɴɢ</color>",
+        "en-US": "<!i>[sky_blue]ᴅᴇʟɪᴠᴇʀʏ</color>"
+    },
+    "ORDER.transfer.deliver.lore": {
+        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Ausgewählt: [sky_blue][amount]</color> / [remaining]</color><br><!i>[grey][sky_blue][ARROW]</color> Klicke unten auf Items oder eine [sky_blue]Shulker-Kiste</color>, um passende Items auszuwählen.</color><br><!i>[grey][sky_blue][ARROW]</color> Klicke oben, um Items aus der [sky_blue]Auswahl</color> zu entfernen.</color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Ein Rechtsklick ändert die Auswahl um ein Item.</color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Items werden erst bei der [sky_blue]Bestätigung</color> entnommen.</color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Selected: [sky_blue][amount]</color> / [remaining]</color><br><!i>[grey][sky_blue][ARROW]</color> Click items or a [sky_blue]Shulker Box</color> below to select matching items.</color><br><!i>[grey][sky_blue][ARROW]</color> Click above to remove items from your [sky_blue]selection</color>.</color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Right-click to change the selection by one item.</color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Items are taken when you [sky_blue]confirm</color>.</color><br>"
+    },
+    "ORDER.transfer.confirm.name": {
+        "de-DE": "<!i>[sky_blue]ʟɪᴇꜰᴇʀᴜɴɢ ʙᴇꜱᴛäᴛɪɢᴇɴ</color>",
+        "en-US": "<!i>[sky_blue]ᴄᴏɴꜰɪʀᴍ ᴅᴇʟɪᴠᴇʀʏ</color>"
+    },
+    "ORDER.transfer.confirm.lore": {
+        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Liefermenge: [sky_blue][amount]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Verkaufssteuer: [red]$[tax]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Du erhältst: [sky_blue]$[net]</color></color><br><!i>[grey][sky_blue][ARROW]</color> Klicke, um die ausgewählten Items zu [sky_blue]liefern</color>.</color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Quantity: [sky_blue][amount]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Sales tax: [red]$[tax]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> You receive: [sky_blue]$[net]</color></color><br><!i>[grey][sky_blue][ARROW]</color> Click to [sky_blue]deliver</color> the selected items.</color><br>"
+    },
+    "ORDER.transfer.claim.name": {
+        "de-DE": "<!i>[sky_blue]ᴀʙʜᴏʟᴜɴɢ</color>",
+        "en-US": "<!i>[sky_blue]ᴄᴏʟʟᴇᴄᴛɪᴏɴ</color>"
+    },
+    "ORDER.transfer.claim.lore": {
+        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Abholbereit: [sky_blue][amount]</color></color><br><!i>[grey][sky_blue][ARROW]</color> Klicke auf einen Stack, um ihn ins Inventar zu legen.</color><br><!i>[grey][sky_blue][ARROW]</color> Mit [sky_blue]Umschalt-Klick</color> holst du so viel ab, wie hineinpasst.</color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Ready to collect: [sky_blue][amount]</color></color><br><!i>[grey][sky_blue][ARROW]</color> Click a stack to move it to your inventory.</color><br><!i>[grey][sky_blue][ARROW]</color> [sky_blue]Shift-click</color> to collect as much as fits.</color><br>"
+    },
+    "ORDER.transfer.claim-all.name": {
+        "de-DE": "<!i>[sky_blue]ᴀʟʟᴇꜱ ᴀʙʜᴏʟᴇɴ</color>",
+        "en-US": "<!i>[sky_blue]ᴄᴏʟʟᴇᴄᴛ ᴀʟʟ</color>"
+    },
+    "ORDER.transfer.claim-all.lore": {
+        "de-DE": "<br><!i>[grey][sky_blue][ARROW]</color> Klicke, um so viele Items wie möglich abzuholen.</color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ARROW]</color> Click to collect as many items as possible.</color><br>"
+    },
+    "ORDER.transfer.selection.lore": {
+        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Ausgewählt: [sky_blue][amount]</color></color><br><!i>[grey][sky_blue][ARROW]</color> Klicke, um diese Items aus der Auswahl zu entfernen.</color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Selected: [sky_blue][amount]</color></color><br><!i>[grey][sky_blue][ARROW]</color> Click to remove these items from the selection.</color><br>"
+    }
+}
