@@ -1,14 +1,202 @@
 {
+    "ORDER.gui.all.title": {
+        "de-DE": "<!i>[sky_blue]Bestellungen</color>",
+        "en-US": "<!i>[sky_blue]Orders</color>"
+    },
+    "ORDER.gui.own.title": {
+        "de-DE": "<!i>[sky_blue]Deine Bestellungen</color>",
+        "en-US": "<!i>[sky_blue]Your orders</color>"
+    },
+    "ORDER.gui.history.title": {
+        "de-DE": "<!i>[sky_blue]Bestellverlauf</color>",
+        "en-US": "<!i>[sky_blue]Order history</color>"
+    },
+    "ORDER.nav.own.name": {
+        "de-DE": "<!i>[sky_blue]ᴅᴇɪɴᴇ ʙᴇꜱᴛᴇʟʟᴜɴɢᴇɴ</color>",
+        "en-US": "<!i>[sky_blue]ʏᴏᴜʀ ᴏʀᴅᴇʀꜱ</color>"
+    },
+    "ORDER.nav.own.lore": {
+        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Klicke, um deine Bestellungen anzusehen.</color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Click to view your orders.</color><br>"
+    },
+    "ORDER.nav.all.name": {
+        "de-DE": "<!i>[sky_blue]ᴀʟʟᴇ ʙᴇꜱᴛᴇʟʟᴜɴɢᴇɴ</color>",
+        "en-US": "<!i>[sky_blue]ᴀʟʟ ᴏʀᴅᴇʀꜱ</color>"
+    },
+    "ORDER.nav.all.lore": {
+        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Klicke, um alle offenen Bestellungen anzusehen.</color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Click to view all open orders.</color><br>"
+    },
+    "ORDER.nav.history.name": {
+        "de-DE": "<!i>[sky_blue]ᴠᴇʀʟᴀᴜꜰ</color>",
+        "en-US": "<!i>[sky_blue]ʜɪꜱᴛᴏʀʏ</color>"
+    },
+    "ORDER.nav.history.lore": {
+        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Klicke, um deinen Bestellverlauf anzusehen.</color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Click to view your order history.</color><br>"
+    },
+    "ORDER.nav.create.name": {
+        "de-DE": "<!i>[sky_blue]ʙᴇꜱᴛᴇʟʟᴇɴ</color>",
+        "en-US": "<!i>[sky_blue]ᴘʟᴀᴄᴇ ᴀɴ ᴏʀᴅᴇʀ</color>"
+    },
+    "ORDER.nav.create.lore": {
+        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Erstelle eine Bestellung mit [sky_blue]/order create</color>.</color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Place an order with [sky_blue]/order create</color>.</color><br>"
+    },
+    "ORDER.nav.previous.name": {
+        "de-DE": "<!i>[sky_blue]ᴠᴏʀʜᴇʀɪɢᴇ ꜱᴇɪᴛᴇ</color>",
+        "en-US": "<!i>[sky_blue]ᴘʀᴇᴠɪᴏᴜꜱ ᴘᴀɢᴇ</color>"
+    },
+    "ORDER.nav.previous.lore": {
+        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Klicke, um zurückzublättern.</color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Click to go back a page.</color><br>"
+    },
+    "ORDER.nav.refresh.name": {
+        "de-DE": "<!i>[sky_blue]ᴀᴋᴛᴜᴀʟɪꜱɪᴇʀᴇɴ</color>",
+        "en-US": "<!i>[sky_blue]ʀᴇꜰʀᴇꜱʜ</color>"
+    },
+    "ORDER.nav.refresh.lore": {
+        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Klicke, um die Seite zu aktualisieren.</color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Click to refresh the page.</color><br>"
+    },
+    "ORDER.nav.next.name": {
+        "de-DE": "<!i>[sky_blue]ɴäᴄʜꜱᴛᴇ ꜱᴇɪᴛᴇ</color>",
+        "en-US": "<!i>[sky_blue]ɴᴇxᴛ ᴘᴀɢᴇ</color>"
+    },
+    "ORDER.nav.next.lore": {
+        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Klicke, um weiterzublättern.</color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Click to go to the next page.</color><br>"
+    },
+    "ORDER.nav.sort.name": {
+        "de-DE": "<!i>[sky_blue]ꜱᴏʀᴛɪᴇʀᴇɴ</color>",
+        "en-US": "<!i>[sky_blue]ꜱᴏʀᴛ</color>"
+    },
+    "ORDER.nav.sort.lore": {
+        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Aktuell: [sky_blue][sort]</color></color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Current: [sky_blue][sort]</color></color><br>"
+    },
+    "ORDER.sort.newest": {
+        "de-DE": "Neueste zuerst",
+        "en-US": "Newest first"
+    },
+    "ORDER.sort.oldest": {
+        "de-DE": "Älteste zuerst",
+        "en-US": "Oldest first"
+    },
+    "ORDER.sort.highest": {
+        "de-DE": "Höchster Stückpreis zuerst",
+        "en-US": "Highest unit price first"
+    },
+    "ORDER.sort.lowest": {
+        "de-DE": "Niedrigster Stückpreis zuerst",
+        "en-US": "Lowest unit price first"
+    },
+    "ORDER.item.open.lore": {
+        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Käufer: [sky_blue][buyer]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Noch gesucht: [sky_blue][remaining]x</color> / [amount]x</color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Stückpreis (brutto): [sky_blue]$[unit_price]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Läuft ab in: [sky_blue][time]</color></color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Buyer: [sky_blue][buyer]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Still wanted: [sky_blue][remaining]x</color> / [amount]x</color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Unit price (gross): [sky_blue]$[unit_price]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Expires in: [sky_blue][time]</color></color><br>"
+    },
+    "ORDER.item.own.lore": {
+        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Status: [sky_blue][status]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Noch gesucht: [sky_blue][remaining]x</color> / [amount]x</color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Abholbereit: [sky_blue][claimable]x</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Stückpreis (brutto): [sky_blue]$[unit_price]</color></color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Status: [sky_blue][status]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Still wanted: [sky_blue][remaining]x</color> / [amount]x</color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Ready to collect: [sky_blue][claimable]x</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Unit price (gross): [sky_blue]$[unit_price]</color></color><br>"
+    },
+    "ORDER.item.action.deliver": {
+        "de-DE": "<br><!i>[grey][sky_blue][ARROW]</color> [sky_blue]Linksklick</color>, um so viele Items wie möglich zu liefern.</color><br><!i>[grey][sky_blue][ARROW]</color> [sky_blue]Rechtsklick</color>, um bis zu einen Stack zu liefern.</color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ARROW]</color> [sky_blue]Left-click</color> to deliver as many items as possible.</color><br><!i>[grey][sky_blue][ARROW]</color> [sky_blue]Right-click</color> to deliver up to one stack.</color><br>"
+    },
+    "ORDER.item.action.own": {
+        "de-DE": "<br><!i>[grey][sky_blue][ARROW]</color> [sky_blue]Linksklick</color>, um gelieferte Items abzuholen.</color><br><!i>[grey][sky_blue][ARROW]</color> [sky_blue]Rechtsklick</color>, um die Bestellung abzubrechen.</color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ARROW]</color> [sky_blue]Left-click</color> to collect delivered items.</color><br><!i>[grey][sky_blue][ARROW]</color> [sky_blue]Right-click</color> to cancel the order.</color><br>"
+    },
+    "ORDER.item.action.claim": {
+        "de-DE": "<br><!i>[grey][sky_blue][ARROW]</color> Klicke, um [sky_blue]gelieferte Items</color> abzuholen.</color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ARROW]</color> Click to collect [sky_blue]delivered items</color>.</color><br>"
+    },
+    "ORDER.status.open": {
+        "de-DE": "Offen",
+        "en-US": "Open"
+    },
+    "ORDER.status.complete": {
+        "de-DE": "Erfüllt",
+        "en-US": "Filled"
+    },
+    "ORDER.status.expired": {
+        "de-DE": "Abgelaufen",
+        "en-US": "Expired"
+    },
+    "ORDER.time": {
+        "de-DE": "[days] T. [hours] Std. [minutes] Min.",
+        "en-US": "[days]d [hours]h [minutes]m"
+    },
+    "ORDER.command.create.usage": {
+        "de-DE": "[grey]Erstelle eine Bestellung mit [sky_blue]/order create [Item] [Menge] [Preis] [piece|stack|total]</color>.<br>Der Preis gilt pro [sky_blue]Stück</color>, pro [sky_blue]Stack</color> oder für die [sky_blue]gesamte Menge</color>.</color>",
+        "en-US": "[grey]Place an order with [sky_blue]/order create [item] [amount] [price] [piece|stack|total]</color>.<br>Set the price per [sky_blue]item</color>, per [sky_blue]stack</color> or for the [sky_blue]entire order</color>.</color>"
+    },
     "ERROR.item.unavailable": {
         "de-DE": "[grey]Dieses Item kann nicht bestellt werden.</color>",
         "en-US": "[grey]This item cannot be ordered.</color>"
     },
     "ERROR.price.invalid": {
-        "de-DE": "[grey]Der angegebene [mint_green_light]Preis</color> ist [red]ungültig!</color></color>",
-        "en-US": "[grey]The specified [mint_green_light]price</color> is [red]invalid!</color></color>"
+        "de-DE": "[grey]Der angegebene [sky_blue]Preis</color> ist [red]ungültig!</color></color>",
+        "en-US": "[grey]The specified [sky_blue]price</color> is [red]invalid!</color></color>"
+    },
+    "ERROR.create.no-money": {
+        "de-DE": "[grey]Du hast [red]nicht genug</color> Geld! Du benötigst [sky_blue]$[cost]</color>, um diese Bestellung zu erstellen.</color>",
+        "en-US": "[grey]You do [red]not have enough</color> money! You need [sky_blue]$[cost]</color> to place this order.</color>"
+    },
+    "ERROR.order.changed": {
+        "de-DE": "[grey]Diese Bestellung hat sich [red]geändert</color>. Bitte versuche es erneut.</color>",
+        "en-US": "[grey]This order has [red]changed</color>. Please try again.</color>"
+    },
+    "ERROR.order.unknown": {
+        "de-DE": "[grey]Die Bestellung konnte [red]nicht bearbeitet</color> werden.</color>",
+        "en-US": "[grey]The order [red]could not be processed</color>.</color>"
+    },
+    "ERROR.deliver.items": {
+        "de-DE": "[grey]Du hast keine [sky_blue]passenden Items</color> in deinem Inventar.</color>",
+        "en-US": "[grey]You have no [sky_blue]matching items</color> in your inventory.</color>"
+    },
+    "ERROR.deliver.changed": {
+        "de-DE": "[grey]Die Bestellung oder dein Inventar hat sich [red]geändert</color>. Bitte versuche es erneut.</color>",
+        "en-US": "[grey]The order or your inventory has [red]changed</color>. Please try again.</color>"
+    },
+    "ERROR.claim.unavailable": {
+        "de-DE": "[grey]Es sind keine Items [sky_blue]abholbereit</color> oder dein Inventar ist [red]voll</color>.</color>",
+        "en-US": "[grey]There are no items [sky_blue]ready to collect</color> or your inventory is [red]full</color>.</color>"
+    },
+    "ORDER.create.success": {
+        "de-DE": "[grey]Du hast [sky_blue][amount]x [item]</color> für insgesamt [sky_blue]$[gross]</color> bestellt!</color>",
+        "en-US": "[grey]You ordered [sky_blue][amount]x [item]</color> for a total of [sky_blue]$[gross]</color>!</color>"
+    },
+    "ORDER.deliver.success": {
+        "de-DE": "[grey]Du hast [sky_blue][amount]x Items</color> geliefert und [sky_blue]$[net]</color> erhalten!</color>",
+        "en-US": "[grey]You delivered [sky_blue][amount]x items</color> and received [sky_blue]$[net]</color>!</color>"
+    },
+    "ORDER.cancel.success": {
+        "de-DE": "[grey]Du hast die Bestellung abgebrochen und [sky_blue]$[refund]</color> zurückbekommen.</color>",
+        "en-US": "[grey]You cancelled the order and got [sky_blue]$[refund]</color> back.</color>"
+    },
+    "ORDER.claim.success": {
+        "de-DE": "[grey]Du hast [sky_blue][amount]x Items</color> abgeholt!</color>",
+        "en-US": "[grey]You collected [sky_blue][amount]x items</color>!</color>"
     },
     "ORDER.alert": {
-        "de-DE": "<br>[grey][prefix] [mint_green_dark][player]</color> möchte [mint_green_light][amount]x</color> [mint_green_dark][item]</color> haben! Dieser Spieler zahlt [mint_green_dark]$[price] pro [paytype]</color>!</color><br>",
-        "en-US": "<br>[grey][prefix] [mint_green_dark][player]</color> wants [mint_green_light][amount]x</color> [mint_green_dark][item]</color>! They are paying [mint_green_dark]$[price] per [paytype]</color>!</color><br>"
+        "de-DE": "<br>[grey][prefix] [sky_blue][player]</color> sucht [sky_blue][amount]x [item]</color> und zahlt insgesamt [sky_blue]$[price]</color>!</color><br>",
+        "en-US": "<br>[grey][prefix] [sky_blue][player]</color> wants [sky_blue][amount]x [item]</color> and is offering [sky_blue]$[price]</color> in total!</color><br>"
+    },
+    "ORDER.status.cancelled": {
+        "de-DE": "Abgebrochen",
+        "en-US": "Cancelled"
+    },
+    "ORDER.status.returned": {
+        "de-DE": "Zurückgegeben",
+        "en-US": "Returned"
+    },
+    "ORDER.transfer.recovered": {
+        "de-DE": "[grey]Dein offener [sky_blue]Bestellvorgang</color> wurde abgeschlossen.</color>",
+        "en-US": "[grey]Your pending [sky_blue]order transfer</color> is complete.</color>"
+    },
+    "ERROR.deliver.returned": {
+        "de-DE": "[grey]Die Bestellung hat sich [red]geändert</color>. Du kannst deine Items im [sky_blue]Bestellverlauf</color> abholen.</color>",
+        "en-US": "[grey]The order has [red]changed</color>. You can collect your items from your [sky_blue]order history</color>.</color>"
     }
 }

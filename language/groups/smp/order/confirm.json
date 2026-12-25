@@ -1,0 +1,26 @@
+{
+    "ORDER.create.confirm.title": {
+        "de-DE": "<!i>[sky_blue]Bestellung erstellen</color>",
+        "en-US": "<!i>[sky_blue]Place order</color>"
+    },
+    "ORDER.create.confirm.lore": {
+        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Bestellung: [sky_blue][amount]x [item]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Hinterlegung: [sky_blue]$[gross]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Einstellungsgebühr (1 %): [sky_blue]$[fee]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Du zahlst: [sky_blue]$[cost]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Verkaufssteuer für Lieferanten: [sky_blue][tax_percent] %</color></color><br><br><!i><i>[dark_grey]Die Einstellungsgebühr wird beim Abbruch nicht erstattet.</color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Order: [sky_blue][amount]x [item]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Deposit: [sky_blue]$[gross]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Listing fee (1%): [sky_blue]$[fee]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> You pay: [sky_blue]$[cost]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Sales tax for suppliers: [sky_blue][tax_percent]%</color></color><br><br><!i><i>[dark_grey]The listing fee is not refunded if you cancel.</color><br>"
+    },
+    "ORDER.deliver.confirm.title": {
+        "de-DE": "<!i>[sky_blue]Bestellung beliefern</color>",
+        "en-US": "<!i>[sky_blue]Deliver items</color>"
+    },
+    "ORDER.deliver.confirm.lore": {
+        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Liefermenge: [sky_blue][amount]x</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Bruttowert: [sky_blue]$[gross]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Verkaufssteuer: [darker_red]$[tax]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Du erhältst: [sky_blue]$[net]</color></color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Quantity: [sky_blue][amount]x</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Gross value: [sky_blue]$[gross]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Sales tax: [darker_red]$[tax]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> You receive: [sky_blue]$[net]</color></color><br>"
+    },
+    "ORDER.cancel.confirm.title": {
+        "de-DE": "<!i>[sky_blue]Bestellung abbrechen</color>",
+        "en-US": "<!i>[sky_blue]Cancel order</color>"
+    },
+    "ORDER.cancel.confirm.lore": {
+        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Du bekommst [sky_blue]$[refund]</color> für die offene Menge zurück.</color><br><br><!i><i>[dark_grey]Gelieferte Items kannst du im Verlauf abholen.</color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> You get [sky_blue]$[refund]</color> back for the outstanding quantity.</color><br><br><!i><i>[dark_grey]You can collect delivered items from your order history.</color><br>"
+    }
+}
