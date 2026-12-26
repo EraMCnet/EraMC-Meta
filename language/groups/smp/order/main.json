@@ -88,8 +88,12 @@
         "en-US": "[grey]You delivered [sky_blue][amount]x items</color> and received [sky_blue]$[net]</color>!</color>"
     },
     "ORDER.deliver.notify": {
-        "de-DE": "[grey]Für deine Bestellung wurden [sky_blue][amount]x [item]</color> geliefert.</color>",
-        "en-US": "[grey]Your order received [sky_blue][amount]x [item]</color>.</color>"
+        "de-DE": "<br>[grey][prefix] Für deine Bestellung wurden [sky_blue][amount]x [item]</color> geliefert. Es fehlen noch [sky_blue][remaining] Stück</color>.</color><br>",
+        "en-US": "<br>[grey][prefix] Your order received [sky_blue][amount]x [item]</color>. You still need [sky_blue][remaining] more</color>.</color><br>"
+    },
+    "ORDER.deliver.notify.complete": {
+        "de-DE": "<br>[grey][prefix] Deine Bestellung ist [sky_blue]vollständig geliefert</color>! Die letzten [sky_blue][amount]x [item]</color> sind abholbereit.</color><br>",
+        "en-US": "<br>[grey][prefix] Your order is [sky_blue]complete</color>! The final [sky_blue][amount]x [item]</color> are ready to collect.</color><br>"
     },
     "ORDER.cancel.success": {
         "de-DE": "[grey]Du hast die Bestellung abgebrochen und [sky_blue]$[refund]</color> zurückbekommen.</color>",
