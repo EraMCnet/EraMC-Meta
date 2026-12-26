@@ -87,6 +87,10 @@
         "de-DE": "[grey]Du hast [sky_blue][amount]x Items</color> geliefert und [sky_blue]$[net]</color> erhalten!</color>",
         "en-US": "[grey]You delivered [sky_blue][amount]x items</color> and received [sky_blue]$[net]</color>!</color>"
     },
+    "ORDER.deliver.notify": {
+        "de-DE": "[grey]Für deine Bestellung wurden [sky_blue][amount]x [item]</color> geliefert.</color>",
+        "en-US": "[grey]Your order received [sky_blue][amount]x [item]</color>.</color>"
+    },
     "ORDER.cancel.success": {
         "de-DE": "[grey]Du hast die Bestellung abgebrochen und [sky_blue]$[refund]</color> zurückbekommen.</color>",
         "en-US": "[grey]You cancelled the order and got [sky_blue]$[refund]</color> back.</color>"
@@ -174,5 +178,25 @@
     "ERROR.transfer.cursor": {
         "de-DE": "[grey]Lege das Item am [sky_blue]Mauszeiger</color> ab und öffne die Bestellung erneut.</color>",
         "en-US": "[grey]Put down the item on your [sky_blue]cursor</color> and reopen the order.</color>"
+    },
+    "ORDER.create.recovered": {
+        "de-DE": "[grey]Deine vorherige [sky_blue]Bestellung</color> wurde bereits erstellt. Du findest sie unter [sky_blue]Deine Bestellungen</color>.</color>",
+        "en-US": "[grey]Your previous [sky_blue]order</color> was already placed. You can find it under [sky_blue]Your orders</color>.</color>"
+    },
+    "ERROR.create.pending": {
+        "de-DE": "[grey]Der Status deiner [sky_blue]Bestellung</color> konnte noch nicht bestätigt werden. Nutze [sky_blue]/order create</color> erneut, um den vorherigen Versuch zu prüfen.</color>",
+        "en-US": "[grey]The status of your [sky_blue]order</color> could not be confirmed yet. Use [sky_blue]/order create</color> again to check the previous attempt.</color>"
+    },
+    "ERROR.claim.resume.group": {
+        "de-DE": "[grey]Schließe deinen offenen [sky_blue]Bestellvorgang</color> in der Servergruppe [sky_blue][group]</color> ab.</color>",
+        "en-US": "[grey]Complete your pending [sky_blue]order transfer</color> in the [sky_blue][group]</color> server group.</color>"
+    },
+    "ERROR.claim.resume.server": {
+        "de-DE": "[grey]Deine [sky_blue]Abholung</color> läuft noch auf [sky_blue][server]</color>. Verbinde dich mit diesem Server, um sie abzuschließen.</color>",
+        "en-US": "[grey]Your [sky_blue]collection</color> is pending on [sky_blue][server]</color>. Connect to that server to complete it.</color>"
+    },
+    "ERROR.claim.resume.snapshot": {
+        "de-DE": "[grey]Der Speicherstand deiner [sky_blue]Abholung</color> konnte nicht zugeordnet werden. Bitte melde dich beim [sky_blue]Support</color>.</color>",
+        "en-US": "[grey]The saved inventory for your [sky_blue]collection</color> could not be verified. Please contact [sky_blue]support</color>.</color>"
     }
 }
