@@ -168,7 +168,11 @@
         "en-US": "<!i>[grey][sky_blue][ARROW]</color> [sky_blue]Right-click</color> to cancel the order.</color><br>"
     },
     "ORDER.item.action.deliver": {
-        "de-DE": "<!i>[grey][sky_blue][ARROW]</color> [sky_blue]Linksklick</color> zum direkten Liefern aller passenden Items.</color><br><!i>[grey][sky_blue][ARROW]</color> [sky_blue]Rechtsklick</color> zur Auswahl einzelner Items.</color><br>",
-        "en-US": "<!i>[grey][sky_blue][ARROW]</color> [sky_blue]Left-click</color> to deliver as many matching items as possible.</color><br><!i>[grey][sky_blue][ARROW]</color> [sky_blue]Right-click</color> to select items to deliver.</color><br>"
+        "de-DE": "<!i>[grey][sky_blue][ARROW]</color> [sky_blue]Linksklick</color> zum direkten Liefern aller passenden Items.</color><br><!i>[grey][sky_blue][ARROW]</color> [sky_blue]Rechtsklick</color> zum Öffnen des Lieferinventars.</color><br>",
+        "en-US": "<!i>[grey][sky_blue][ARROW]</color> [sky_blue]Left-click</color> to deliver as many matching items as possible.</color><br><!i>[grey][sky_blue][ARROW]</color> [sky_blue]Right-click</color> to open the delivery inventory.</color><br>"
+    },
+    "ERROR.deliver.no-room": {
+        "de-DE": "[grey]Mach etwas [sky_blue]Platz im Inventar</color>, damit du den Rest oder deine Shulker-Kiste zurückbekommst.</color>",
+        "en-US": "[grey]Make some [sky_blue]room in your inventory</color> for the leftover items or your Shulker Box.</color>"
     }
 }
