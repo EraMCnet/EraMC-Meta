@@ -75,14 +75,6 @@
         "de-DE": "[grey]Die Bestellung konnte [red]nicht bearbeitet</color> werden.</color>",
         "en-US": "[grey]The order [red]could not be processed</color>.</color>"
     },
-    "ERROR.deliver.items": {
-        "de-DE": "[grey]Du hast keine [sky_blue]passenden Items</color> in deinem Inventar.</color>",
-        "en-US": "[grey]You have no [sky_blue]matching items</color> in your inventory.</color>"
-    },
-    "ERROR.deliver.changed": {
-        "de-DE": "[grey]Die Bestellung oder dein Inventar hat sich [red]geändert</color>. Bitte versuche es erneut.</color>",
-        "en-US": "[grey]The order or your inventory has [red]changed</color>. Please try again.</color>"
-    },
     "ERROR.claim.unavailable": {
         "de-DE": "[grey]Es sind keine Items [sky_blue]abholbereit</color> oder dein Inventar ist [red]voll</color>.</color>",
         "en-US": "[grey]There are no items [sky_blue]ready to collect</color> or your inventory is [red]full</color>.</color>"
@@ -168,11 +160,19 @@
         "en-US": "<!i>[grey][sky_blue][ARROW]</color> [sky_blue]Right-click</color> to cancel the order.</color><br>"
     },
     "ORDER.item.action.deliver": {
-        "de-DE": "<!i>[grey][sky_blue][ARROW]</color> [sky_blue]Linksklick</color> zum direkten Liefern aller passenden Items.</color><br><!i>[grey][sky_blue][ARROW]</color> [sky_blue]Rechtsklick</color> zum Öffnen des Lieferinventars.</color><br>",
-        "en-US": "<!i>[grey][sky_blue][ARROW]</color> [sky_blue]Left-click</color> to deliver as many matching items as possible.</color><br><!i>[grey][sky_blue][ARROW]</color> [sky_blue]Right-click</color> to open the delivery inventory.</color><br>"
+        "de-DE": "<!i>[grey][sky_blue][ARROW]</color> Klicke, um das [sky_blue]Lieferinventar</color> zu öffnen.</color><br>",
+        "en-US": "<!i>[grey][sky_blue][ARROW]</color> Click to open the [sky_blue]delivery inventory</color>.</color><br>"
     },
     "ERROR.deliver.no-room": {
-        "de-DE": "[grey]Mach etwas [sky_blue]Platz im Inventar</color>, damit du den Rest oder deine Shulker-Kiste zurückbekommst.</color>",
-        "en-US": "[grey]Make some [sky_blue]room in your inventory</color> for the leftover items or your Shulker Box.</color>"
+        "de-DE": "[grey]Mach etwas [sky_blue]Platz im Inventar</color> für übrige Items oder Shulker-Kisten.</color>",
+        "en-US": "[grey]Make some [sky_blue]room in your inventory</color> for leftover items or Shulker Boxes.</color>"
+    },
+    "ERROR.transfer.inventory-changed": {
+        "de-DE": "[grey]Der Bestellvorgang konnte nicht abgeschlossen werden. Bitte [sky_blue]öffne die Bestellung erneut</color>.</color>",
+        "en-US": "[grey]The order transfer could not be completed. Please [sky_blue]reopen the order</color>.</color>"
+    },
+    "ERROR.transfer.cursor": {
+        "de-DE": "[grey]Lege das Item am [sky_blue]Mauszeiger</color> ab und öffne die Bestellung erneut.</color>",
+        "en-US": "[grey]Put down the item on your [sky_blue]cursor</color> and reopen the order.</color>"
     }
 }

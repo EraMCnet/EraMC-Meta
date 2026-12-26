@@ -1,7 +1,7 @@
 {
     "ORDER.transfer.deliver.title": {
-        "de-DE": "<!i>[grey]Items hier ablegen</color>",
-        "en-US": "<!i>[grey]Drop items here</color>"
+        "de-DE": "<!i>[grey]Lieferinventar</color>",
+        "en-US": "<!i>[grey]Delivery inventory</color>"
     },
     "ORDER.transfer.claim.title": {
         "de-DE": "<!i>[grey]Abholinventar</color>",
@@ -20,24 +20,24 @@
         "en-US": "<!i>[sky_blue]ᴅᴇʟɪᴠᴇʀ ɪᴛᴇᴍꜱ</color>"
     },
     "ORDER.transfer.deliver.lore": {
-        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Gesucht: [sky_blue][remaining] [item]</color></color><br><br><!i>[grey][sky_blue][ARROW]</color> Ziehe passende Items nach oben, um sie [sky_blue]direkt zu liefern</color>.</color><br><!i>[grey][sky_blue][ROUNDDOT]</color> [sky_blue]Umschalt-Klick</color> liefert einen Stack.</color><br>",
-        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Wanted: [sky_blue][remaining] [item]</color></color><br><br><!i>[grey][sky_blue][ARROW]</color> Drag matching items into the top slots to [sky_blue]deliver them immediately</color>.</color><br><!i>[grey][sky_blue][ROUNDDOT]</color> [sky_blue]Shift-click</color> to deliver a stack.</color><br>"
+        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Gesucht: [sky_blue][remaining] [item]</color></color><br><br><!i>[grey][sky_blue][ARROW]</color> Lege passende Items und [sky_blue]Shulker-Kisten</color> oben ab.</color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Die Lieferung wird beim [sky_blue]Schließen</color> abgeschickt.</color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Wanted: [sky_blue][remaining] [item]</color></color><br><br><!i>[grey][sky_blue][ARROW]</color> Place matching items and [sky_blue]Shulker Boxes</color> in the top slots.</color><br><!i>[grey][sky_blue][ROUNDDOT]</color> The items are delivered when you [sky_blue]close</color> the inventory.</color><br>"
     },
     "ORDER.transfer.claim.name": {
         "de-DE": "<!i>[sky_blue]ᴀʙʜᴏʟᴜɴɢ</color>",
         "en-US": "<!i>[sky_blue]ᴄᴏʟʟᴇᴄᴛɪᴏɴ</color>"
     },
     "ORDER.transfer.claim.lore": {
-        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Abholbereit: [sky_blue][amount]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Seite: [sky_blue][page]</color> / [lastpage]</color><br><!i>[grey][sky_blue][ARROW]</color> Linksklick holt den Stack ab, Rechtsklick die Hälfte.</color><br><!i>[grey][sky_blue][ARROW]</color> Mit [sky_blue]Umschalt-Klick</color> holst du so viel ab, wie hineinpasst.</color><br>",
-        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Ready to collect: [sky_blue][amount]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Page: [sky_blue][page]</color> / [lastpage]</color><br><!i>[grey][sky_blue][ARROW]</color> Left-click for the whole stack, right-click for half.</color><br><!i>[grey][sky_blue][ARROW]</color> [sky_blue]Shift-click</color> to collect as much as fits.</color><br>"
+        "de-DE": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Abholbereit: [sky_blue][amount]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Seite: [sky_blue][page]</color> / [lastpage]</color><br><br><!i>[grey][sky_blue][ARROW]</color> Ziehe Items in dein Inventar oder nutze [sky_blue]Umschalt-Klick</color>.</color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Die Abholung wird beim [sky_blue]Schließen</color> gespeichert.</color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ROUNDDOT]</color> Ready to collect: [sky_blue][amount]</color></color><br><!i>[grey][sky_blue][ROUNDDOT]</color> Page: [sky_blue][page]</color> / [lastpage]</color><br><br><!i>[grey][sky_blue][ARROW]</color> Drag items into your inventory or use [sky_blue]Shift-click</color>.</color><br><!i>[grey][sky_blue][ROUNDDOT]</color> The items are collected when you [sky_blue]close</color> the inventory.</color><br>"
     },
     "ORDER.transfer.claim-all.name": {
         "de-DE": "<!i>[sky_blue]ᴀʟʟᴇꜱ ᴀʙʜᴏʟᴇɴ</color>",
         "en-US": "<!i>[sky_blue]ᴄᴏʟʟᴇᴄᴛ ᴀʟʟ</color>"
     },
     "ORDER.transfer.claim-all.lore": {
-        "de-DE": "<br><!i>[grey][sky_blue][ARROW]</color> Klicke, um so viele Items wie möglich abzuholen.</color><br>",
-        "en-US": "<br><!i>[grey][sky_blue][ARROW]</color> Click to collect as many items as possible.</color><br>"
+        "de-DE": "<br><!i>[grey][sky_blue][ARROW]</color> Verschiebe so viele Items wie möglich in dein Inventar.</color><br>",
+        "en-US": "<br><!i>[grey][sky_blue][ARROW]</color> Move as many items as possible into your inventory.</color><br>"
     },
     "ORDER.transfer.previous.name": {
         "de-DE": "<!i>[sky_blue]ᴠᴏʀʜᴇʀɪɢᴇ ꜱᴇɪᴛᴇ</color>",
